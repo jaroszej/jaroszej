@@ -1,6 +1,6 @@
 ### Hey, I'm Jason 👋 
 
-- Software Engineer @ WebMD 👨‍💻
+- Software Enginee 👨‍💻
 - Michigan born, New York City based ✋ → 🗽
 - Earning my MSCS at New York University 📚
 
