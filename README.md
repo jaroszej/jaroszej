@@ -1,8 +1,7 @@
 ### Hey, I'm Jason 👋 
 
-- Software Enginee 👨‍💻
-- Michigan born, New York City based ✋ → 🗽
-- Earning my MSCS at New York University 📚
+- Software Enginee
+- Michigan → NYC → St. Louis
 
 <hr />
 
